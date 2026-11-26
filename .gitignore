@@ -1,0 +1,18 @@
+# 依赖目录（体积大，可 npm install 还原）
+node_modules/
+
+# 运行时日志与临时文件
+logs/
+*.log
+tests/.tmp*
+tests/.cache/
+
+# 系统 / 编辑器文件
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# git 自身
+.git/
